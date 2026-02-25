@@ -1,0 +1,77 @@
+﻿body{
+    background:linear-gradient(135deg,#a8c0ff 0%,#3f2b96 100%);
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content :center;
+    font-family :'Segoe UI',Tahoma, Verdana, Geneva, Tahoma, sans-serif;
+}
+.glass-card{
+    background:rgba(#c573f6);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.3);
+    border-radius :2rem;
+    padding :3rem;
+    width:100%;
+    max-width:450px;
+    box-shadow:0 8px 32px 0 rgba(31,38,135,0.37);
+}
+.form-control{
+    background:rgba(255,255,255,0.9);
+    border:none;
+    border-radius :50px;
+    padding :0.75rem 1.5rem;
+    margin-bottom:1.25rem;
+}
+.input-group-text {
+    height: 38px;
+    width: 40px;
+}
+.btn-signup{
+    background:linear-gradient(#ffd800 0%,#8e54e9 51%,#4776e6 100%) ;
+   
+    height:45px;
+    width:200px;
+    border:none;
+    font-weight :600;
+    color:green;
+    border-radius :50px;
+    padding:0.75rem;
+    transition :0.5s;
+}
+
+.btn-signup hover{
+    background-position:right center ;
+    color :white ;
+}
+.social-btn{
+    width:45px;
+    height :45px;
+    border-radius :50%;
+    display :inline-flex ;
+    align-items:center;
+    justify-content :center;
+   
+    margin :0 10px;
+    transition :transform 0.3s;
+}
+.google {
+    background: white;
+    color: rgba(red,green,blue);
+}
+.facebook{
+    
+    background:blue;
+    color: white;
+}
+.apple {
+    background: gray;
+    color: white;
+}
+.social-btn hover{
+    transform :translateY(-3px);
+}
+.text-white-50 a{
+    color:white;
+    text-decoration :underline;
+}
